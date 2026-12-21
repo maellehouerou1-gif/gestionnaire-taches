@@ -51,3 +51,22 @@ Le projet est prévu pour être développé en plusieurs étapes, avec au moins 
 
 ## Auteur
 À compléter avec votre nom et votre classe.
+## Historique du projet
+
+Le projet a été développé progressivement en utilisant Git
+pour suivre les différentes étapes de son évolution.
+
+### Fonctionnalités réalisées
+- Initialisation du projet.
+- Ajout de nouvelles tâches.
+- Affichage des tâches.
+- Modification du statut des tâches.
+- Suppression des tâches.
+- Sauvegarde des données au format JSON.
+
+## Gestion du versionnement
+
+Le projet utilise Git et GitHub pour :
+- Suivre les modifications du code.
+- Enregistrer les différentes versions avec des commits.
+- Partager le projet sur GitHub.
