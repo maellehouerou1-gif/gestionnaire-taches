@@ -1,0 +1,58 @@
+ALGORITHME GestionnaireDeTaches
+
+VARIABLES
+    taches : liste de tâches
+    choix : entier
+    nouvelleTache : chaîne
+    numero : entier
+
+DEBUT
+
+    CHARGER les tâches depuis le fichier "taches.json"
+
+    REPETER
+        AFFICHER "===== GESTIONNAIRE DE TACHES ====="
+        AFFICHER "1. Afficher les tâches"
+        AFFICHER "2. Ajouter une tâche"
+        AFFICHER "3. Marquer une tâche comme terminée"
+        AFFICHER "4. Supprimer une tâche"
+        AFFICHER "5. Quitter"
+
+        LIRE choix
+
+        SELON choix FAIRE
+
+            CAS 1 :
+                POUR chaque tâche dans taches FAIRE
+                    AFFICHER son numéro, son titre et son statut
+                FIN POUR
+
+            CAS 2 :
+                AFFICHER "Saisir le titre de la tâche :"
+                LIRE nouvelleTache
+                AJOUTER nouvelleTache à taches
+                SAUVEGARDER taches dans "taches.json"
+
+            CAS 3 :
+                AFFICHER "Numéro de la tâche à terminer :"
+                LIRE numero
+                MODIFIER le statut de la tâche en "terminée"
+                SAUVEGARDER taches dans "taches.json"
+
+            CAS 4 :
+                AFFICHER "Numéro de la tâche à supprimer :"
+                LIRE numero
+                SUPPRIMER la tâche correspondante
+                SAUVEGARDER taches dans "taches.json"
+
+            CAS 5 :
+                AFFICHER "Au revoir !"
+
+            AUTRE CAS :
+                AFFICHER "Choix invalide"
+
+        FIN SELON
+
+    JUSQU'A choix = 5
+
+FIN
